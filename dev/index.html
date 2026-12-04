@@ -11,7 +11,7 @@ Pkg.add(&quot;EarthSciMLBase&quot;)</code></pre><h2 id="Feature-Summary"><a clas
   [1ecd5474] GraphMakie v0.6.6
   [fa8bd995] MetaGraphsNext v0.8.0
 ⌃ [961ee093] ModelingToolkit v11.26.8
-  [91a5bcdd] Plots v1.41.9
+  [91a5bcdd] Plots v1.41.10
 ⌃ [0c5d862f] Symbolics v7.39.0
 Info Packages marked with ⌃ and ⌅ have new versions available. Those with ⌃ may be upgradable, but those with ⌅ are restricted by compatibility constraints from upgrading. To see why use `status --outdated`</code></pre></details><details><summary>and using this machine and Julia version.</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi">Julia Version 1.13.4
 Commit c1ac32ab733 (2026-11-13 17:30 UTC)
@@ -19,9 +19,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × INTEL(R) XEON(R) PLATINUM 8573C
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, emeraldrapids)
+  LLVM: libLLVM-20.1.8 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:
@@ -34,7 +34,7 @@ Environment:
   [1520ce14] AbstractTrees v0.4.5
 ⌅ [6a4ca0a5] AcceleratedKernels v0.4.4
   [7d9f7c33] Accessors v0.1.46
-  [79e6a3ab] Adapt v4.8.0
+  [79e6a3ab] Adapt v4.8.1
   [4f381ef7] AdaptiveArrayPools v0.3.12
   [35492f91] AdaptivePredicates v1.2.0
   [66dad0bd] AliasTables v1.1.3
@@ -42,7 +42,7 @@ Environment:
   [27a7e980] Animations v0.4.2
   [dce04be8] ArgCheck v2.5.0
   [ec485272] ArnoldiMethod v0.4.0
-  [4fba245c] ArrayInterface v7.30.2
+  [4fba245c] ArrayInterface v7.31.0
   [4c555306] ArrayLayouts v1.16.1
   [a9b6321e] Atomix v1.7.0
   [67c07d97] Automa v1.2.0
@@ -70,7 +70,7 @@ Environment:
   [159f3aea] Cairo v1.1.1
   [13f3f980] CairoMakie v0.15.17
   [479239e8] Catalyst v16.2.1 `https://github.com/SciML/Catalyst.jl#deb00dd`
-  [d360d2e6] ChainRulesCore v1.26.8
+  [d360d2e6] ChainRulesCore v1.26.9
   [fb6a15b2] CloseOpenIntervals v0.1.13
   [944b1d66] CodecZlib v0.7.9
   [6b39b394] CodecZstd v0.8.7
@@ -107,7 +107,7 @@ Environment:
 ⌅ [0c46a032] DifferentialEquations v7.17.0
   [a0c0ee7d] DifferentiationInterface v0.7.22
   [8d63f2c5] DispatchDoctor v0.4.29
-  [31c24e10] Distributions v0.25.135
+  [31c24e10] Distributions v0.25.136
 ⌅ [ffbed154] DocStringExtensions v0.9.5
   [e30172f5] Documenter v1.20.0
 ⌅ [5b8099bc] DomainSets v0.7.18
@@ -127,7 +127,7 @@ Environment:
   [9aa1b823] FastClosures v0.3.2
   [442a2c76] FastGaussQuadrature v1.3.0
   [9ea80cae] FastInterpolations v0.4.20
-  [a4df4552] FastPower v1.5.1
+  [a4df4552] FastPower v1.5.2
   [5789e2e9] FileIO v1.20.0
   [8fc22ac5] FilePaths v0.9.0
   [48062228] FilePathsBase v0.9.24
@@ -147,7 +147,7 @@ Environment:
   [a0844989] Gamma v1.2.1
   [c145ed77] GenericSchur v0.5.9
   [5c1252a2] GeometryBasics v0.5.13
-  [d7ba0133] Git v1.5.0
+  [d7ba0133] Git v1.6.0
   [1ecd5474] GraphMakie v0.6.6
   [a2bd30eb] Graphics v1.1.3
   [86223c79] Graphs v1.15.0
@@ -186,21 +186,21 @@ Environment:
 ⌅ [63c18a36] KernelAbstractions v0.9.48
   [5ab0869b] KernelDensity v0.6.13
   [ba0b0d4f] Krylov v0.10.12
-  [929cbde3] LLVM v10.8.1
+  [929cbde3] LLVM v10.8.2
   [b964fa9f] LaTeXStrings v1.4.1
-  [23fbe1c1] Latexify v0.16.12
+  [23fbe1c1] Latexify v0.16.18
 ⌅ [73f95e8e] LatticeRules v0.0.1
   [10f19ff3] LayoutPointers v0.1.17
   [0e77f7df] LazilyInitializedFields v1.3.0
-  [5078a376] LazyArrays v2.14.9
+  [5078a376] LazyArrays v2.14.10
   [21706172] LazyJLLWrappers v1.2.7
   [8cdb02fc] LazyModules v0.3.1
 ⌃ [87fe0de2] LineSearch v0.1.14
   [d3d80556] LineSearches v7.8.2
 ⌅ [7ed4a6bd] LinearSolve v3.87.0
   [2ab3a3ac] LogExpFunctions v1.0.6
-  [e6f89c97] LoggingExtras v1.2.0
-  [1914dd2f] MacroTools v0.5.16
+  [e6f89c97] LoggingExtras v1.3.0
+  [1914dd2f] MacroTools v0.5.17
   [ee78f7c6] Makie v0.24.17
   [d125e4d3] ManualMemory v0.1.8
   [dbb5928d] MappedArrays v0.4.3
@@ -275,8 +275,8 @@ Environment:
   [eebad327] PkgVersion v0.3.3
   [ccf2f8ad] PlotThemes v3.3.0
   [995b91a9] PlotUtils v1.5.1
-  [91a5bcdd] Plots v1.41.9
-  [e409e4f3] PoissonRandom v0.4.14
+  [91a5bcdd] Plots v1.41.10
+  [e409e4f3] PoissonRandom v0.4.15
   [f517fe37] Polyester v0.7.19
   [1d0040c9] PolyesterWeave v0.2.2
   [647866c9] PolygonOps v0.1.2
@@ -305,7 +305,7 @@ Environment:
   [ae029012] Requires v1.3.1
   [ae5879a3] ResettableStacks v1.4.0
   [79098fc4] Rmath v0.9.0
-  [f2b01f46] Roots v3.0.15
+  [f2b01f46] Roots v3.0.16
   [5eaf0fd0] RoundingEmulator v0.2.1
   [7e49a35a] RuntimeGeneratedFunctions v0.5.27
 ⌃ [9dfe8606] SCCNonlinearSolve v1.13.0
@@ -339,7 +339,7 @@ Environment:
   [64909d44] StateSelection v1.11.1
   [aedffcd0] Static v1.4.6
   [0d7ed370] StaticArrayInterface v1.10.0
-  [90137ffa] StaticArrays v1.9.25
+  [90137ffa] StaticArrays v1.9.26
   [1e83bf80] StaticArraysCore v1.4.5
   [10745b16] Statistics v1.11.5
   [82ae8749] StatsAPI v1.8.0
@@ -404,7 +404,7 @@ Environment:
   [0656b61e] GLFW_jll v3.5.1+0
   [d2c73de3] GR_jll v0.73.27+0
 ⌅ [b0724c58] GettextRuntime_jll v0.22.4+0
-⌅ [61579ee1] Ghostscript_jll v9.55.1+0
+  [61579ee1] Ghostscript_jll v10.8.0+0
   [59f7168a] Giflib_jll v6.1.3+0
   [020c3dae] Git_LFS_jll v3.8.1+0
   [f8c6e375] Git_jll v2.56.0+0
@@ -446,7 +446,7 @@ Environment:
   [ffd25f8a] XZ_jll v5.8.4+0
   [f67eecfb] Xorg_libICE_jll v1.1.2+0
   [c834827a] Xorg_libSM_jll v1.2.6+0
-  [4f6342f7] Xorg_libX11_jll v1.8.14+0
+  [4f6342f7] Xorg_libX11_jll v1.8.14+1
   [0c0b7dd1] Xorg_libXau_jll v1.0.13+0
   [935fb764] Xorg_libXcursor_jll v1.2.4+0
   [a3789734] Xorg_libXdmcp_jll v1.1.6+0
@@ -474,7 +474,7 @@ Environment:
   [a4ae2306] libaom_jll v3.15.3+0
   [0ac62f75] libass_jll v0.17.5+0
   [1183f4f0] libdecor_jll v0.2.2+0
-  [46979653] libdeflate_jll v1.26.0+1
+  [46979653] libdeflate_jll v1.27.0+0
   [8e53e030] libdrm_jll v2.4.134+0
   [2db6ffa8] libevdev_jll v1.13.4+0
   [f638f0a6] libfdk_aac_jll v3.0.0+0
@@ -542,4 +542,4 @@ Environment:
   [3f19e933] p7zip_jll v17.8.5+0
 Info Packages marked with ⌃ and ⌅ have new versions available. Those with ⌃ may be upgradable, but those with ⌅ are restricted by compatibility constraints from upgrading. To see why use `status --outdated -m`</code></pre></details>You can also download the 
 <a href="<p>https://github.com/EarthSciML/EarthSciMLBase.jl/tree/gh-pages/v0.25.14/assets/Manifest.toml</p>">manifest</a> file and the
-<a href="<p>https://github.com/EarthSciML/EarthSciMLBase.jl/tree/gh-pages/v0.25.14/assets/Project.toml</p>">project</a> file.</article><nav class="docs-footer"><a class="docs-footer-nextpage" href="composition/">Composition »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Friday 27 November 2026 09:56">Friday 27 November 2026</span>. Using Julia version 1.13.4.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+<a href="<p>https://github.com/EarthSciML/EarthSciMLBase.jl/tree/gh-pages/v0.25.14/assets/Project.toml</p>">project</a> file.</article><nav class="docs-footer"><a class="docs-footer-nextpage" href="composition/">Composition »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Friday 4 December 2026 14:03">Friday 4 December 2026</span>. Using Julia version 1.13.4.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
